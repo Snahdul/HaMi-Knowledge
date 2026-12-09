@@ -1,0 +1,9 @@
+<Project Sdk="MSTest.Sdk">
+  <PropertyGroup><RestorePackagesWithLockFile>true</RestorePackagesWithLockFile></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="HaMi.Agentic" Version="[0.1.0-rc.3]" />
+    <PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="[10.11.0]" />
+    <ProjectReference Include="../../src/HaMi.Knowledge.Contracts/HaMi.Knowledge.Contracts.csproj" />
+    <ProjectReference Include="../../src/HaMi.Knowledge/HaMi.Knowledge.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HaMi.Knowledge.Contracts/HaMi.Knowledge.Contracts.csproj" />
+    <Project Path="src/HaMi.Knowledge.Host/HaMi.Knowledge.Host.csproj" />
+    <Project Path="src/HaMi.Knowledge/HaMi.Knowledge.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HaMi.Knowledge.Tests/HaMi.Knowledge.Tests.csproj" />
+  </Folder>
+</Solution>

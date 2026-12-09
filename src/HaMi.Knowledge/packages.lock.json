@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net11.0": {
+      "HaMi.Agentic": {
+        "type": "Direct",
+        "requested": "[0.1.0-rc.3, 0.1.0-rc.3]",
+        "resolved": "0.1.0-rc.3",
+        "contentHash": "wxJR5o+Xp5edbpbHysgGB07lt1xdFR8HOTAZSFH5kq/tFrsOLtBhoYZa+kFExG+fG8mlJKdzwLNLcgI2eh210w=="
+      },
+      "Microsoft.Extensions.AI.Abstractions": {
+        "type": "Direct",
+        "requested": "[10.11.0, 10.11.0]",
+        "resolved": "10.11.0",
+        "contentHash": "h4DX/TdJU4fk1GGaf19n6Kujkj6VXbGeL4UEOsQ8+ZJC5fVApPauokCtvBP684BYbczUYZQNfo1mbmyHG4WVSg=="
+      },
+      "hami.knowledge.contracts": {
+        "type": "Project",
+        "dependencies": {
+          "HaMi.Agentic": "[0.1.0-rc.3, 0.1.0-rc.3]"
+        }
+      }
+    }
+  }
+}

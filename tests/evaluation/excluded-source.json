@@ -1,0 +1,9 @@
+{
+  "Reference": {
+    "SourceId": "C-not-admitted",
+    "Revision": "control-v1",
+    "Locator": "fixture:C-not-admitted",
+    "Title": "Ausgeschlossener synthetischer Kontrollbestand"
+  },
+  "Text": "Der Freigabecode des fiktiven Projekts Fink ist ZEPHYR-NOT-ADMITTED-7315.\n"
+}

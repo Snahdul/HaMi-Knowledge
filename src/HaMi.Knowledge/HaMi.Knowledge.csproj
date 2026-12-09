@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><EnableDynamicLoading>true</EnableDynamicLoading><RestorePackagesWithLockFile>true</RestorePackagesWithLockFile></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="HaMi.Agentic" Version="[0.1.0-rc.3]" ExcludeAssets="runtime" />
+    <PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="[10.11.0]" ExcludeAssets="runtime" />
+    <ProjectReference Include="../HaMi.Knowledge.Contracts/HaMi.Knowledge.Contracts.csproj" Private="false" />
+  </ItemGroup>
+</Project>
