@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="HaMi.Agentic" Version="[0.1.0-rc.3]" />
+    <PackageReference Include="HaMi.Agentic.Maf" Version="[0.1.0-rc.3]" />
+    <ProjectReference Include="../HaMi.Knowledge.Contracts/HaMi.Knowledge.Contracts.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,5 @@
+# Normalize documentation only; byte-bound artifacts require explicit decisions.
+*.md text eol=lf
+.editorconfig text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
