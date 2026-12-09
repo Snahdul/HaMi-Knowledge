@@ -1,7 +1,7 @@
 # HaMi Knowledge
 ### Structured Knowledge · Provenance · Evidence · Agentic Access
 
-**Manifest – Entwurf V0.2 (zur Owner-Abnahme)**  
+**Manifest – Entwurf V0.3 (zur Owner-Abnahme)**  
 9. Dezember 2026
 
 ## Präambel
@@ -67,6 +67,10 @@ Der Mensch bestimmt Ziele, fachliche Anforderungen und die Grenzen der Wissensnu
 Die Verfügbarkeit einer Quelle begründet noch keine Berechtigung zu ihrer Nutzung oder Weitergabe. Dokumentinhalte und Werkzeugergebnisse begründen keine Ausführungsautorität. Lesezugriff, abgeleitete Informationen und schreibende Veränderungen sind hinsichtlich ihrer tatsächlichen Auswirkungen zu unterscheiden.
 
 Vertraulichkeit, Quellenrechte und Zugriffsbeschränkungen müssen auch bei Retrieval, Antwortgenerierung und der Bereitstellung abgeleiteter Informationen berücksichtigt werden. Die konkreten Schutzmaßnahmen folgen dem jeweiligen Anwendungsfall.
+
+HaMi Knowledge wird öffentlich entwickelt. Software, fachliche Anforderungen, Architekturentscheidungen, Issues und veröffentlichungsfähige Referenzfälle können öffentlich bereitgestellt werden. Gewöhnliche technische Betriebsinformationen (beispielsweise interne IP-Adressen, Hostnamen, VM-Bezeichnungen und freigegebene Infrastrukturzusammenhänge) dürfen für die vereinbarten realen Referenzfälle verwendet werden. Die Freigabe solcher Angaben bedeutet keine pauschale Freigabe privater Quelldokumente oder Wissensbestände.
+
+Zugangsdaten, API-Schlüssel, Tokens, private Schlüssel, vertrauliche Quellinhalte und private personenbezogene Inhalte werden nicht veröffentlicht. Dies gilt auch für Git-Historie, Issues, Pull Requests, Konfigurationen, Logs, Testdaten, CI-Artefakte und Prüfnachweise. Veröffentlichungen sind vorab auf Vertraulichkeit und Quellenrechte zu prüfen. Öffentliche CI verwendet ausschließlich veröffentlichungsfähige Daten und erhält keinen Zugriff auf private Systeme oder Wissensbestände. Prüfungen mit nicht öffentlichen Originalquellen erfolgen separat in autorisierten isolierten Umgebungen. Abgeleitete Inhalte unterliegen denselben Veröffentlichungsgrenzen wie ihre Quellen, sofern sie vertrauliche Informationen enthalten.
 
 ## 7. Verantwortung der Projekte
 
