@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <DefineConstants>$(DefineConstants);OPENAI</DefineConstants>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../src/HaMi.Knowledge.Host/HaMi.Knowledge.Host.csproj" />
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="[11.1.0]" />
+    <PackageReference Include="OpenAI" Version="[2.15.0]" />
+    <Compile Include="obj/GeneratedProviderProbe.cs" />
+  </ItemGroup>
+</Project>

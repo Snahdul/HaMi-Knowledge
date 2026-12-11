@@ -1,0 +1,1023 @@
+[
+  {
+    "type": "object",
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "Need": {
+            "type": "string",
+            "const": "Determined"
+          },
+          "Parts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "Assessment": {
+                  "type": "string",
+                  "const": "Open"
+                },
+                "Description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "Limit": {
+                  "type": "integer",
+                  "enum": [
+                    0,
+                    1,
+                    2
+                  ]
+                },
+                "Explanation": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "Context": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {},
+                    "required": [],
+                    "additionalProperties": false
+                  },
+                  "minItems": 0,
+                  "maxItems": 0
+                }
+              },
+              "required": [
+                "Assessment",
+                "Description",
+                "Limit",
+                "Explanation",
+                "Context"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "Need",
+          "Parts"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "Need": {
+            "type": "string",
+            "const": "ClarificationRequired"
+          },
+          "Question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "Context": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {},
+              "required": [],
+              "additionalProperties": false
+            },
+            "minItems": 0,
+            "maxItems": 0
+          }
+        },
+        "required": [
+          "Need",
+          "Question",
+          "Context"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  },
+  {
+    "type": "object",
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "Need": {
+            "type": "string",
+            "const": "Determined"
+          },
+          "Parts": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "Assessment": {
+                      "type": "string",
+                      "const": "Fulfilled"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "PassageId": {
+                            "type": "string",
+                            "enum": [
+                              "P1"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "PassageId"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1
+                    },
+                    "Statements": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Text": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "Kind": {
+                            "type": "integer",
+                            "enum": [
+                              0,
+                              1
+                            ]
+                          },
+                          "Evidence": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "enum": [
+                                "P1"
+                              ]
+                            },
+                            "minItems": 1
+                          }
+                        },
+                        "required": [
+                          "Text",
+                          "Kind",
+                          "Evidence"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 0
+                    }
+                  },
+                  "required": [
+                    "Assessment",
+                    "Description",
+                    "Sources",
+                    "Statements"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "Assessment": {
+                      "type": "string",
+                      "const": "Fulfilled"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "PassageId": {
+                            "type": "string",
+                            "enum": [
+                              "P1"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "PassageId"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 0,
+                      "maxItems": 0
+                    },
+                    "Statements": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Text": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "Kind": {
+                            "type": "integer",
+                            "enum": [
+                              0,
+                              1
+                            ]
+                          },
+                          "Evidence": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "enum": [
+                                "P1"
+                              ]
+                            },
+                            "minItems": 1
+                          }
+                        },
+                        "required": [
+                          "Text",
+                          "Kind",
+                          "Evidence"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "Assessment",
+                    "Description",
+                    "Sources",
+                    "Statements"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "Assessment": {
+                      "type": "string",
+                      "const": "Open"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Limit": {
+                      "type": "integer",
+                      "enum": [
+                        0,
+                        1,
+                        2
+                      ]
+                    },
+                    "Explanation": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Context": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Text": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "Kind": {
+                            "type": "integer",
+                            "enum": [
+                              0,
+                              1
+                            ]
+                          },
+                          "Evidence": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "enum": [
+                                "P1"
+                              ]
+                            },
+                            "minItems": 1
+                          }
+                        },
+                        "required": [
+                          "Text",
+                          "Kind",
+                          "Evidence"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 0
+                    }
+                  },
+                  "required": [
+                    "Assessment",
+                    "Description",
+                    "Limit",
+                    "Explanation",
+                    "Context"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "Need",
+          "Parts"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "Need": {
+            "type": "string",
+            "const": "ClarificationRequired"
+          },
+          "Question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "Context": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "Text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "Kind": {
+                  "type": "integer",
+                  "enum": [
+                    0,
+                    1
+                  ]
+                },
+                "Evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "P1"
+                    ]
+                  },
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "Text",
+                "Kind",
+                "Evidence"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "Need",
+          "Question",
+          "Context"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  },
+  {
+    "type": "object",
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "Need": {
+            "type": "string",
+            "const": "Determined"
+          },
+          "Parts": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "Assessment": {
+                      "type": "string",
+                      "const": "Fulfilled"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "PassageId": {
+                            "type": "string",
+                            "enum": [
+                              "P1",
+                              "P2"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "PassageId"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1
+                    },
+                    "Statements": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Text": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "Kind": {
+                            "type": "integer",
+                            "enum": [
+                              0,
+                              1
+                            ]
+                          },
+                          "Evidence": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "enum": [
+                                "P1",
+                                "P2"
+                              ]
+                            },
+                            "minItems": 1
+                          }
+                        },
+                        "required": [
+                          "Text",
+                          "Kind",
+                          "Evidence"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 0
+                    }
+                  },
+                  "required": [
+                    "Assessment",
+                    "Description",
+                    "Sources",
+                    "Statements"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "Assessment": {
+                      "type": "string",
+                      "const": "Fulfilled"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "PassageId": {
+                            "type": "string",
+                            "enum": [
+                              "P1",
+                              "P2"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "PassageId"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 0,
+                      "maxItems": 0
+                    },
+                    "Statements": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Text": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "Kind": {
+                            "type": "integer",
+                            "enum": [
+                              0,
+                              1
+                            ]
+                          },
+                          "Evidence": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "enum": [
+                                "P1",
+                                "P2"
+                              ]
+                            },
+                            "minItems": 1
+                          }
+                        },
+                        "required": [
+                          "Text",
+                          "Kind",
+                          "Evidence"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "Assessment",
+                    "Description",
+                    "Sources",
+                    "Statements"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "Assessment": {
+                      "type": "string",
+                      "const": "Open"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Limit": {
+                      "type": "integer",
+                      "enum": [
+                        0,
+                        1,
+                        2
+                      ]
+                    },
+                    "Explanation": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Context": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Text": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "Kind": {
+                            "type": "integer",
+                            "enum": [
+                              0,
+                              1
+                            ]
+                          },
+                          "Evidence": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "enum": [
+                                "P1",
+                                "P2"
+                              ]
+                            },
+                            "minItems": 1
+                          }
+                        },
+                        "required": [
+                          "Text",
+                          "Kind",
+                          "Evidence"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 0
+                    }
+                  },
+                  "required": [
+                    "Assessment",
+                    "Description",
+                    "Limit",
+                    "Explanation",
+                    "Context"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "Need",
+          "Parts"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "Need": {
+            "type": "string",
+            "const": "ClarificationRequired"
+          },
+          "Question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "Context": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "Text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "Kind": {
+                  "type": "integer",
+                  "enum": [
+                    0,
+                    1
+                  ]
+                },
+                "Evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "P1",
+                      "P2"
+                    ]
+                  },
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "Text",
+                "Kind",
+                "Evidence"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "Need",
+          "Question",
+          "Context"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  },
+  {
+    "type": "object",
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "Need": {
+            "type": "string",
+            "const": "Determined"
+          },
+          "Parts": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "Assessment": {
+                      "type": "string",
+                      "const": "Fulfilled"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "PassageId": {
+                            "type": "string",
+                            "enum": [
+                              "P1",
+                              "P2",
+                              "P3"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "PassageId"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1
+                    },
+                    "Statements": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Text": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "Kind": {
+                            "type": "integer",
+                            "enum": [
+                              0,
+                              1
+                            ]
+                          },
+                          "Evidence": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "enum": [
+                                "P1",
+                                "P2",
+                                "P3"
+                              ]
+                            },
+                            "minItems": 1
+                          }
+                        },
+                        "required": [
+                          "Text",
+                          "Kind",
+                          "Evidence"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 0
+                    }
+                  },
+                  "required": [
+                    "Assessment",
+                    "Description",
+                    "Sources",
+                    "Statements"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "Assessment": {
+                      "type": "string",
+                      "const": "Fulfilled"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Sources": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "PassageId": {
+                            "type": "string",
+                            "enum": [
+                              "P1",
+                              "P2",
+                              "P3"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "PassageId"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 0,
+                      "maxItems": 0
+                    },
+                    "Statements": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Text": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "Kind": {
+                            "type": "integer",
+                            "enum": [
+                              0,
+                              1
+                            ]
+                          },
+                          "Evidence": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "enum": [
+                                "P1",
+                                "P2",
+                                "P3"
+                              ]
+                            },
+                            "minItems": 1
+                          }
+                        },
+                        "required": [
+                          "Text",
+                          "Kind",
+                          "Evidence"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "Assessment",
+                    "Description",
+                    "Sources",
+                    "Statements"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "Assessment": {
+                      "type": "string",
+                      "const": "Open"
+                    },
+                    "Description": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Limit": {
+                      "type": "integer",
+                      "enum": [
+                        0,
+                        1,
+                        2
+                      ]
+                    },
+                    "Explanation": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "Context": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Text": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "Kind": {
+                            "type": "integer",
+                            "enum": [
+                              0,
+                              1
+                            ]
+                          },
+                          "Evidence": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "enum": [
+                                "P1",
+                                "P2",
+                                "P3"
+                              ]
+                            },
+                            "minItems": 1
+                          }
+                        },
+                        "required": [
+                          "Text",
+                          "Kind",
+                          "Evidence"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 0
+                    }
+                  },
+                  "required": [
+                    "Assessment",
+                    "Description",
+                    "Limit",
+                    "Explanation",
+                    "Context"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "Need",
+          "Parts"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "Need": {
+            "type": "string",
+            "const": "ClarificationRequired"
+          },
+          "Question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "Context": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "Text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "Kind": {
+                  "type": "integer",
+                  "enum": [
+                    0,
+                    1
+                  ]
+                },
+                "Evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "P1",
+                      "P2",
+                      "P3"
+                    ]
+                  },
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "Text",
+                "Kind",
+                "Evidence"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "Need",
+          "Question",
+          "Context"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  }
+]
