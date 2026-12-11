@@ -4,9 +4,9 @@
     "net11.0": {
       "HaMi.Agentic": {
         "type": "Direct",
-        "requested": "[0.1.0-rc.3, 0.1.0-rc.3]",
-        "resolved": "0.1.0-rc.3",
-        "contentHash": "wxJR5o+Xp5edbpbHysgGB07lt1xdFR8HOTAZSFH5kq/tFrsOLtBhoYZa+kFExG+fG8mlJKdzwLNLcgI2eh210w=="
+        "requested": "[0.1.0-rc.5, 0.1.0-rc.5]",
+        "resolved": "0.1.0-rc.5",
+        "contentHash": "mxkmYQKIZ6kazU3TJZqJunEJpi2RkdO7RKy5wLKrNLrmbXmkRX5cUemxiMwyVqxJOkmFlqwuH8XpJwPUuIVX5Q=="
       }
     }
   }
